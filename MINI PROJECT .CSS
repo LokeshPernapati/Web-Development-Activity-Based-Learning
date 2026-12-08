@@ -1,0 +1,34 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+p {
+    font-size: 18px;
+}
+
+a {
+    color: darkred;
+    text-decoration: none;
+    margin: 10px;
+}
+
+img {
+    border: 3px solid white;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+}
